@@ -1,3 +1,3 @@
-# Règles de codage et de documentation en programmation. 
+## Règles de codage et de documentation en programmation. 
 
 Ce wiki est en développement...
